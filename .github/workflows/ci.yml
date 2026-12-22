@@ -186,7 +186,7 @@ jobs:
           path: dist/
 
       - name: Publish distribution to PyPI
-        uses: pypa/gh-action-pypi-publish@dc37677b2e1c63e2034f94d8a5b11f265b73ba33 # v1.14.2
+        uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086 # v1.14.3
 
       - name: Download project SBOM
         uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
@@ -323,7 +323,7 @@ jobs:
 
       - name: Publish distribution to internal PyPI
         # The target package registry requires credential-based authentication.
-        uses: pypa/gh-action-pypi-publish@dc37677b2e1c63e2034f94d8a5b11f265b73ba33 # zizmor: ignore[use-trusted-publishing]
+        uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086 # zizmor: ignore[use-trusted-publishing]
         with:
           repository-url: ${{ steps.vault.outputs.PUBLISH_PYPI_HOST }}
           user: ${{ steps.vault.outputs.PUBLISH_PYPI_USERNAME }}
